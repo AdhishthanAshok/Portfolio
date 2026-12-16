@@ -1,9 +1,9 @@
 const Database = () => {
     return (
         <div className="w-full max-w-4xl px-4 md:px-8">
-            <h1 className="text-2xl font-bold text-left py-8 italic text-gray-900 dark:text-white">
-                Databases:
-            </h1>
+            <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-left py-6 text-slate-900 dark:text-white">
+                Databases
+            </h2>
             <div className="grid grid-cols-3 md:grid-cols-6 gap-10 md:gap-20 pb-10">
 
                 {/* PostgreSQL */}
@@ -73,6 +73,20 @@ const Database = () => {
                     />
                     <div id="tooltip-database-6" role="tooltip" className="tooltip-content">
                         Sequelize
+                        <div className="tooltip-arrow"></div>
+                    </div>
+                </div>
+
+                {/* Redis */}
+                <div className="relative group">
+                    <img
+                        className="h-auto w-16 rounded-lg hover:scale-110 bg-white p-1"
+                        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg"
+                        alt="Redis"
+                        data-tooltip-target="tooltip-database-7"
+                    />
+                    <div id="tooltip-database-7" role="tooltip" className="tooltip-content">
+                        Redis
                         <div className="tooltip-arrow"></div>
                     </div>
                 </div>

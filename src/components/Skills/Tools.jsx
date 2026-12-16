@@ -1,9 +1,11 @@
+import { Workflow, Server } from "lucide-react";
+
 const Tools = () => {
     return (
         <div className="w-full max-w-4xl px-4 md:px-8">
-            <h1 className="text-2xl font-bold text-left py-8 italic text-gray-900 dark:text-white">
-                Tools:
-            </h1>
+            <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-left py-6 text-slate-900 dark:text-white">
+                Tools &amp; Infrastructure
+            </h2>
             <div className="grid grid-cols-3 md:grid-cols-6 gap-10 md:gap-20 pb-10">
 
                 {/* Git */}
@@ -142,6 +144,62 @@ const Tools = () => {
                     />
                     <div id="tooltip-tools-8" role="tooltip" className="tooltip-content">
                         Excel
+                        <div className="tooltip-arrow"></div>
+                    </div>
+                </div>
+
+                {/* Linux */}
+                <div className="relative group">
+                    <img
+                        className="h-auto w-16 rounded-lg hover:scale-110 bg-white p-1"
+                        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"
+                        alt="Linux"
+                        data-tooltip-target="tooltip-tools-9"
+                    />
+                    <div id="tooltip-tools-9" role="tooltip" className="tooltip-content">
+                        Linux
+                        <div className="tooltip-arrow"></div>
+                    </div>
+                </div>
+
+                {/* Docker */}
+                <div className="relative group">
+                    <img
+                        className="h-auto w-16 rounded-lg hover:scale-110 bg-white p-1"
+                        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
+                        alt="Docker"
+                        data-tooltip-target="tooltip-tools-10"
+                    />
+                    <div id="tooltip-tools-10" role="tooltip" className="tooltip-content">
+                        Docker
+                        <div className="tooltip-arrow"></div>
+                    </div>
+                </div>
+
+                {/* CI/CD */}
+                <div className="relative group">
+                    <div
+                        className="h-16 w-16 rounded-lg hover:scale-110 bg-white p-1 flex items-center justify-center text-indigo-600"
+                        data-tooltip-target="tooltip-tools-11"
+                    >
+                        <Workflow className="w-10 h-10" />
+                    </div>
+                    <div id="tooltip-tools-11" role="tooltip" className="tooltip-content">
+                        CI/CD
+                        <div className="tooltip-arrow"></div>
+                    </div>
+                </div>
+
+                {/* Caddy */}
+                <div className="relative group">
+                    <div
+                        className="h-16 w-16 rounded-lg hover:scale-110 bg-white p-1 flex items-center justify-center text-emerald-600"
+                        data-tooltip-target="tooltip-tools-12"
+                    >
+                        <Server className="w-10 h-10" />
+                    </div>
+                    <div id="tooltip-tools-12" role="tooltip" className="tooltip-content">
+                        Caddy
                         <div className="tooltip-arrow"></div>
                     </div>
                 </div>

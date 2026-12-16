@@ -1,60 +1,55 @@
-import React from "react";
+import { ExternalLink, Code2 } from "lucide-react";
 
-const ProjectCard = ({ img, title, skills, live_link, code_link }) => {
+const ProjectCard = ({
+  img,
+  title,
+  description,
+  skills,
+  live_link,
+  code_link,
+}) => {
   return (
-    <div className="max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-      <img src={img} alt="" className="object-fill h-48 w-96 rounded-lg" />
-      <div className="p-5">
-        <h5 className="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
+    <div className="w-full max-w-sm h-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-sm hover:border-indigo-500/40 dark:hover:border-indigo-500/40 transition-colors duration-150 ease-out flex flex-col overflow-hidden">
+      <img
+        src={img}
+        alt={title}
+        className="object-cover h-48 w-full border-b border-slate-200 dark:border-slate-800"
+      />
+      <div className="p-5 flex-1 flex flex-col">
+        <h3 className="mb-2 text-xl font-bold tracking-tight text-slate-900 dark:text-white leading-snug">
           {title}
-        </h5>
-        <p className="mb-3 font-normal text-gray-700 dark:text-gray-400">
-          Made with : <span className="font-semibold"> {skills} </span>
+        </h3>
+        {description && (
+          <p className="mb-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed line-clamp-4">
+            {description}
+          </p>
+        )}
+        <p className="mb-5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed mt-auto">
+          <span className="font-semibold text-slate-800 dark:text-slate-200">
+            Built with:{" "}
+          </span>
+          {skills}
         </p>
-        <div className="flex justify-between">
-          {live_link ? <a
-            href={live_link}
-            className="hover:scale-105 transition-all duration-100 inline-flex items-center px-3 py-2 text-sm font-medium text-center text-white bg-gray-800 rounded-lg hover:bg-gray-700  dark:text-black dark:bg-gray-100 dark:hover:bg-gray-300"
-            target="_blank"
-          >
-            Live Demo
-            <svg
-              className="rtl:rotate-180 w-3.5 h-3.5 ms-2 "
-              aria-hidden="true"
-              xmlns="http://www.w3.org/2000/svg"
-              fill="none"
-              viewBox="0 0 14 10"
+        <div className="flex flex-wrap items-center gap-2.5 pt-2 border-t border-slate-100 dark:border-slate-800">
+          {live_link && (
+            <a
+              href={live_link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-700 dark:bg-indigo-500 dark:hover:bg-indigo-600 rounded-lg transition-colors duration-150 ease-out"
             >
-              <path
-                stroke="currentColor"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth="2"
-                d="M1 5h12m0 0L9 1m4 4L9 9"
-              />
-            </svg>
-          </a> : <></>}
+              <span>Live Demo</span>
+              <ExternalLink className="w-3.5 h-3.5" />
+            </a>
+          )}
           <a
             href={code_link}
-            className="inline-flex items-center px-3 py-2 text-sm font-medium text-center text-gray-800  rounded-lg hover:underline  dark:text-white"
             target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 text-sm font-semibold rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors duration-150 ease-out"
           >
-            Go to Code
-            <svg
-              className="rtl:rotate-180 w-3.5 h-3.5 ms-2"
-              aria-hidden="true"
-              xmlns="http://www.w3.org/2000/svg"
-              fill="none"
-              viewBox="0 0 14 10"
-            >
-              <path
-                stroke="currentColor"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth="2"
-                d="M1 5h12m0 0L9 1m4 4L9 9"
-              />
-            </svg>
+            <Code2 className="w-3.5 h-3.5" />
+            <span>View Code</span>
           </a>
         </div>
       </div>

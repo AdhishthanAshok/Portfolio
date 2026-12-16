@@ -1,9 +1,9 @@
 const Frontend = () => {
     return (
         <div className="w-full max-w-4xl px-4 md:px-8">
-            <h1 className="text-2xl font-bold text-left italic py-8 text-gray-900 dark:text-white">
-                Frontend Technologies:
-            </h1>
+            <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-left py-6 text-slate-900 dark:text-white">
+                Frontend
+            </h2>
             <div className="grid grid-cols-3 md:grid-cols-6 gap-10 md:gap-20 pb-10">
 
                 {/* React.js */}

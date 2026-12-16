@@ -1,9 +1,11 @@
+import { ShieldCheck, Network, Layers } from "lucide-react";
+
 const Backend = () => {
     return (
         <div className="w-full max-w-4xl px-4 md:px-8">
-            <h1 className="text-2xl font-bold text-left py-8 italic text-gray-900 dark:text-white">
-                Backend & Cloud Technologies:
-            </h1>
+            <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-left py-6 text-slate-900 dark:text-white">
+                Backend &amp; Cloud
+            </h2>
             <div className="grid grid-cols-3 md:grid-cols-6 gap-10 md:gap-16 pb-10">
 
                 {/* FastAPI */}
@@ -51,8 +53,8 @@ const Backend = () => {
                 {/* Microservices */}
                 <div className="relative group">
                     <img
-                        className="h-auto w-16 rounded-lg hover:scale-110 bg-white p-1"
-                        src="https://img.icons8.com/?size=100&id=p03V32a35Nf3&format=png&color=000000"
+                        className="h-auto w-20 rounded-lg hover:scale-110 bg-white p-1"
+                        src="https://img.icons8.com/?size=100&id=JW5gJygyxzwI&format=png&color=000000"
                         alt="Microservices"
                         data-tooltip-target="tooltip-backend-4"
                     />
@@ -62,16 +64,58 @@ const Backend = () => {
                     </div>
                 </div>
 
-                {/* Async Programming */}
+                {/* Async / Asyncio */}
                 <div className="relative group">
                     <img
                         className="h-auto w-16 rounded-lg hover:scale-110 bg-white p-1"
-                        src="https://img.icons8.com/?size=100&id=92582&format=png&color=000000"
-                        alt="Async Programming"
+                        src="https://img.icons8.com/?size=100&id=wpAS1DRPgCop&format=png&color=000000"
+                        alt="Async / Asyncio"
                         data-tooltip-target="tooltip-backend-5"
                     />
                     <div id="tooltip-backend-5" role="tooltip" className="tooltip-content">
-                        Async Programming
+                        Async / Asyncio
+                        <div className="tooltip-arrow"></div>
+                    </div>
+                </div>
+
+                {/* Pydantic */}
+                <div className="relative group">
+                    <div
+                        className="h-16 w-16 rounded-lg hover:scale-110 bg-white p-1 flex items-center justify-center text-pink-600"
+                        data-tooltip-target="tooltip-backend-10"
+                    >
+                        <ShieldCheck className="w-10 h-10" />
+                    </div>
+                    <div id="tooltip-backend-10" role="tooltip" className="tooltip-content">
+                        Pydantic
+                        <div className="tooltip-arrow"></div>
+                    </div>
+                </div>
+
+                {/* System Design */}
+                <div className="relative group">
+                    <div
+                        className="h-16 w-16 rounded-lg hover:scale-110 bg-white p-1 flex items-center justify-center text-indigo-600"
+                        data-tooltip-target="tooltip-backend-11"
+                    >
+                        <Network className="w-10 h-10" />
+                    </div>
+                    <div id="tooltip-backend-11" role="tooltip" className="tooltip-content">
+                        System Design
+                        <div className="tooltip-arrow"></div>
+                    </div>
+                </div>
+
+                {/* Background Job Processing (ARQ) */}
+                <div className="relative group">
+                    <div
+                        className="h-16 w-16 rounded-lg hover:scale-110 bg-white p-1 flex items-center justify-center text-emerald-600"
+                        data-tooltip-target="tooltip-backend-12"
+                    >
+                        <Layers className="w-10 h-10" />
+                    </div>
+                    <div id="tooltip-backend-12" role="tooltip" className="tooltip-content">
+                        Background Job Processing (ARQ)
                         <div className="tooltip-arrow"></div>
                     </div>
                 </div>
@@ -94,7 +138,7 @@ const Backend = () => {
                 <div className="relative group">
                     <img
                         className="h-auto w-16 rounded-lg hover:scale-110 bg-white p-1"
-                        src="https://img.icons8.com/?size=100&id=121175&format=png&color=000000"
+                        src="https://img.icons8.com/?size=100&id=25728&format=png&color=000000"
                         alt="Amazon S3"
                         data-tooltip-target="tooltip-backend-7"
                     />
@@ -108,7 +152,7 @@ const Backend = () => {
                 <div className="relative group">
                     <img
                         className="h-auto w-16 rounded-lg hover:scale-110 bg-white p-1"
-                        src="https://img.icons8.com/?size=100&id=114881&format=png&color=000000"
+                        src="https://img.icons8.com/?size=100&id=heQa_XKLT3nf&format=png&color=000000"
                         alt="EC2"
                         data-tooltip-target="tooltip-backend-8"
                     />
@@ -118,16 +162,16 @@ const Backend = () => {
                     </div>
                 </div>
 
-                {/* GCP */}
+                {/* GCP / Google Cloud Storage */}
                 <div className="relative group">
                     <img
                         className="h-auto w-16 rounded-lg hover:scale-110 bg-white p-1"
                         src="https://img.icons8.com/?size=100&id=20774&format=png&color=000000"
-                        alt="GCP"
+                        alt="GCP / Google Cloud Storage"
                         data-tooltip-target="tooltip-backend-9"
                     />
                     <div id="tooltip-backend-9" role="tooltip" className="tooltip-content">
-                        GCP
+                        GCP / Google Cloud Storage
                         <div className="tooltip-arrow"></div>
                     </div>
                 </div>

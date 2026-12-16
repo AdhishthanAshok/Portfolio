@@ -1,55 +1,56 @@
-import React from 'react';
+import { ExternalLink } from "lucide-react";
 
 const ExperienceCard = ({
-    companyName,
-    logoSrc,
-    workDetails,
-    isImageLeft = false,
-    companyUrl,
+  companyName,
+  role = "Software Engineer",
+  period,
+  workDetails,
+  companyUrl,
 }) => {
-    return (
-        <div className="w-full max-w-5xl mx-auto my-8 md:my-16 px-4 group">
-            <div className={`flex flex-col ${isImageLeft ? 'md:flex-row-reverse' : 'md:flex-row'} 
-                items-center gap-6 md:gap-10 p-5 md:p-10 rounded-2xl md:rounded-3xl 
-                bg-white/70 dark:bg-white/[0.03] border border-slate-200 dark:border-white/10 
-                backdrop-blur-xl transition-all duration-500 shadow-lg`}>
+  return (
+    <div className="w-full max-w-4xl mx-auto my-6 group">
+      <div className="p-6 sm:p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:border-indigo-500/40 dark:hover:border-indigo-500/40 transition-colors duration-150 ease-out">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-5 mb-6 border-b border-slate-200 dark:border-slate-800">
+          <div>
+            <h3 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
+              <a
+                href={companyUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-150 ease-out"
+              >
+                {companyName}
+                <ExternalLink className="w-4 h-4 sm:w-5 sm:h-5 opacity-60 group-hover:opacity-100 transition-opacity duration-150 ease-out" />
+              </a>
+            </h3>
+            {period && (
+              <p className="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400 mt-1">
+                {period}
+              </p>
+            )}
+          </div>
 
-                {/* Logo Section - Smaller and centered on mobile */}
-                <div className="w-full md:w-1/3 flex justify-center">
-                    <div className="p-6 md:p-8 rounded-xl bg-slate-50 dark:bg-slate-900/50 border border-slate-100 dark:border-white/5 w-full max-w-[200px] md:max-w-none">
-                        <img
-                            src={logoSrc}
-                            alt={`${companyName} Logo`}
-                            className="w-full h-auto object-contain grayscale group-hover:grayscale-0 transition-all duration-500"
-                        />
-                    </div>
-                </div>
-
-                {/* Text Content - Center aligned on mobile, left on desktop */}
-                <div className="w-full md:w-2/3 text-left">
-                    <div className="mb-4 md:mb-6">
-                        <h3 className="text-xl md:text-3xl font-bold text-slate-900 dark:text-white mb-2">
-                            <a href={companyUrl} target="_blank" rel="noopener noreferrer" className="hover:text-indigo-500 transition-colors">
-                                {companyName}
-                            </a>
-                        </h3>
-                        <span className="inline-block px-3 py-1 text-[10px] md:text-xs font-semibold rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20">
-                            Software Engineer
-                        </span>
-                    </div>
-
-                    <div className="space-y-3 md:space-y-4 text-slate-600 dark:text-slate-300 text-sm md:text-lg">
-                        {workDetails.map((detail, index) => (
-                            <div key={index} className="flex gap-2 md:gap-3">
-                                <span className="text-indigo-500 font-bold">▹</span>
-                                <div dangerouslySetInnerHTML={{ __html: detail }} className="leading-relaxed" />
-                            </div>
-                        ))}
-                    </div>
-                </div>
-            </div>
+          <span className="inline-block w-fit px-3.5 py-1.5 text-xs sm:text-sm font-semibold rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20">
+            {role}
+          </span>
         </div>
-    );
+
+        <div className="space-y-3 text-slate-600 dark:text-slate-300 text-sm sm:text-base">
+          {workDetails.map((detail, index) => (
+            <div key={index} className="flex items-start gap-3">
+              <span className="text-indigo-600 dark:text-indigo-400 font-bold mt-1">
+                ▹
+              </span>
+              <div
+                dangerouslySetInnerHTML={{ __html: detail }}
+                className="leading-relaxed"
+              />
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
 };
 
 export default ExperienceCard;
