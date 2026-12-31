@@ -34,7 +34,7 @@ const Projects = () => {
             title="KnowFlow AI"
             description="Multi-tenant AI knowledge platform with tenant-isolated storage, hybrid semantic/keyword search (RRF), citation-backed RAG, and async Redis/ARQ workflows with SSRF protection, deployed on AWS EC2 with Caddy."
             skills="Python, FastAPI, PostgreSQL (pgvector), Redis (ARQ), Docker, AWS (EC2, S3), Caddy, Next.js"
-            live_link=""
+            live_link="https://knowflow-ai.duckdns.org/"
             code_link="https://github.com/AdhishthanAshok"
           />
           <ProjectCard
@@ -42,7 +42,7 @@ const Projects = () => {
             title="Smart AI Wardrobe & Styling Assistant"
             description="Full-stack digital wardrobe platform with item categorization, Google Gemini API context-aware outfit recommendations and shopping redundancy analysis, plus automated background removal and JWT auth."
             skills="Python, FastAPI, PostgreSQL, Redis, Next.js, Google Gemini API, rembg"
-            live_link=""
+            live_link="https://ai-inventory-nu.vercel.app"
             code_link="https://github.com/AdhishthanAshok"
           />
           <ProjectCard
