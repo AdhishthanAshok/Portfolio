@@ -4,22 +4,22 @@ const CERTIFICATIONS = [
   {
     title: "Machine Learning",
     issuer: "DeepLearning.AI & Stanford Online",
-    url: "https://drive.google.com/file/d/1Ow1JO4ZRxB2CmtRiWG0pwQLiWJqXf8_F/view",
+    url: "https://www.coursera.org/account/accomplishments/specialization/RAFYXPUA28H1",
   },
   {
     title: "AI Agents and Agentic AI in Python",
     issuer: "Powered by Generative AI",
-    url: "https://drive.google.com/file/d/1Er4xLuFW7sdk1syGWxMwxd0dZDCdGmzw/view",
+    url: "https://www.coursera.org/account/accomplishments/specialization/SB8G70SV6ZO3",
   },
   {
     title: "AI-Powered Software and System Design",
     issuer: "Powered by Generative AI",
-    url: "https://drive.google.com/file/d/1gf8Ws8M3pwA_6wWWSfi8iYoEt980RXve/view",
+    url: "https://www.coursera.org/account/accomplishments/verify/LMYOIW3SZJV3",
   },
   {
     title: "AWS Fundamentals",
     issuer: "AWS (Amazon Web Services)",
-    url: "https://www.coursera.org/account/accomplishments/specialization/certificate/R6TCB5L3HB9B",
+    url: "https://www.coursera.org/account/accomplishments/specialization/R6TCB5L3HB9B",
   },
 ];
 
